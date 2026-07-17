@@ -1,0 +1,14 @@
+{
+  "name": "gooaye-podcast-summarizer",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Fetch the latest Gooaye transcript and summarize it with a local Ollama model.",
+  "scripts": {
+    "start": "node podcast-summarizer.mjs",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
